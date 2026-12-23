@@ -63,6 +63,10 @@ header .tagline::after {
   z-index: 1;
 }
 
+.vcard img {
+  border-radius: 50%;
+}
+
 .vcard a {
   color: inherit;
 }
